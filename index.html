@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe Mensual | valenciaplaza.com | Marzo 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-main: #FFFFFF;
+            --bg-surface: #F3F8FF;
+            --bg-accent-soft: #DDEFFF;
+            --text-primary: #001F78;
+            --text-secondary: #3a4a7a;
+            --text-tertiary: #7685AF;
+            --blue-primary: #001F78;
+            --blue-medium: #2B88D8;
+            --blue-light: #DDEFFF;
+            --blue-pale: #F3F8FF;
+            --salmon-accent: #FF7F7A;
+            --salmon-bg: #FFF0EF;
+            --gray-medium: #7685AF;
+            --gray-dark: #616268;
+            --gray-light: #B4B4B4;
+            --border-normal: rgba(0,31,120,0.10);
+            --border-emphasis: rgba(0,31,120,0.18);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            font-weight: 400;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            background: var(--bg-main);
+        }
+
+        .container {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* NAV */
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-emphasis);
+            z-index: 100;
+            padding: 16px 0;
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--gray-medium);
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+            background: var(--bg-surface);
+        }
+
+        .nav-links a.active {
+            color: #fff;
+            background: var(--blue-primary);
+        }
+
+        /* HERO */
+        .hero {
+            background: var(--blue-primary);
+            background-image: 
+                radial-gradient(ellipse at 20% 80%, rgba(43,136,216,0.3) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(255,127,122,0.2) 0%, transparent 50%);
+            padding: 72px 0 64px;
+            color: #fff;
+        }
+
+        .hero-eyebrow {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.65);
+            margin-bottom: 12px;
+        }
+
+        .hero-title {
+            font-size: clamp(28px, 4.5vw, 42px);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 8px;
+        }
+
+        .hero-subtitle {
+            font-size: 17px;
+            font-weight: 400;
+            color: rgba(255,255,255,0.75);
+            margin-bottom: 40px;
+        }
+
+        .hero-kpis {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .hero-kpi {
+            text-align: center;
+        }
+
+        .hero-kpi-value {
+            font-size: 34px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: var(--salmon-accent);
+            margin-bottom: 4px;
+        }
+
+        .hero-kpi-label {
+            font-size: 12px;
+            color: rgba(255,255,255,0.65);
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 56px 0;
+        }
+
+        .section-header {
+            margin-bottom: 32px;
+        }
+
+        .section-eyebrow {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--blue-medium);
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-size: clamp(22px, 3.5vw, 32px);
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.02em;
+        }
+
+        /* CARDS */
+        .card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-normal);
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .card-accent {
+            background: var(--blue-primary);
+            border: none;
+        }
+
+        .card-accent .card-value {
+            color: var(--salmon-accent);
+        }
+
+        .card-accent .card-label {
+            color: rgba(255,255,255,0.65);
+        }
+
+        .card-value {
+            font-size: 34px;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.02em;
+        }
+
+        .card-label {
+            font-size: 13px;
+            color: var(--text-tertiary);
+            margin-top: 4px;
+        }
+
+        /* GRID LAYOUTS */
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        /* TABLES */
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead th {
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.07em;
+            color: var(--gray-medium);
+            text-align: left;
+            padding: 12px 16px;
+            border-bottom: 2px solid var(--border-emphasis);
+            white-space: nowrap;
+        }
+
+        tbody td {
+            font-size: 13px;
+            color: var(--text-secondary);
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--border-normal);
+            vertical-align: top;
+        }
+
+        tbody tr:hover {
+            background: var(--bg-surface);
+        }
+
+        .table-rank {
+            font-weight: 600;
+            color: var(--text-tertiary);
+            width: 40px;
+        }
+
+        .table-title {
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .table-url {
+            font-size: 11px;
+            color: var(--text-tertiary);
+            margin-top: 4px;
+            word-break: break-all;
+        }
+
+        .table-number {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-align: right;
+        }
+
+        .table-number-secondary {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            text-align: right;
+        }
+
+        /* BADGES */
+        .badge {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+
+        .badge-blue {
+            background: var(--blue-light);
+            color: var(--text-primary);
+        }
+
+        .badge-green {
+            background: #e8f5ee;
+            color: #1a7a45;
+        }
+
+        .badge-red {
+            background: var(--salmon-bg);
+            color: #c0392b;
+        }
+
+        .badge-amber {
+            background: #fff8e1;
+            color: #856404;
+        }
+
+        .badge-gray {
+            background: #f0f0f0;
+            color: var(--gray-dark);
+        }
+
+        /* PROGRESS BARS */
+        .progress-bar {
+            background: var(--blue-light);
+            border-radius: 3px;
+            height: 8px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            background: var(--blue-medium);
+            height: 100%;
+            border-radius: 3px;
+        }
+
+        .progress-fill.accent {
+            background: var(--salmon-accent);
+        }
+
+        /* INSIGHT BOXES */
+        .insight-box {
+            background: var(--bg-surface);
+            border-left: 3px solid var(--blue-medium);
+            border-radius: 0 10px 10px 0;
+            padding: 20px 24px;
+            margin: 24px 0;
+        }
+
+        .insight-box.alert {
+            background: var(--salmon-bg);
+            border-left-color: var(--salmon-accent);
+        }
+
+        .insight-box-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .insight-box p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        /* CHANNEL DISTRIBUTION */
+        .channel-row {
+            display: flex;
+            align-items: center;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--border-normal);
+        }
+
+        .channel-row:last-child {
+            border-bottom: none;
+        }
+
+        .channel-name {
+            width: 140px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .channel-bar-wrapper {
+            flex: 1;
+            margin: 0 20px;
+        }
+
+        .channel-stats {
+            display: flex;
+            gap: 32px;
+            min-width: 200px;
+        }
+
+        .channel-stat {
+            text-align: right;
+        }
+
+        .channel-stat-value {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .channel-stat-label {
+            font-size: 11px;
+            color: var(--text-tertiary);
+        }
+
+        /* RECOMMENDATIONS */
+        .recommendation {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-normal);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+
+        .recommendation-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: var(--blue-primary);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+            border-radius: 50%;
+            margin-bottom: 16px;
+        }
+
+        .recommendation-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        .recommendation p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--blue-primary);
+            padding: 48px 0;
+            margin-top: 40px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-brand {
+            font-size: 14px;
+            font-weight: 600;
+            color: rgba(255,255,255,0.75);
+        }
+
+        .footer-text {
+            font-size: 13px;
+            color: rgba(255,255,255,0.40);
+        }
+
+        /* SCROLL TO TOP */
+        .scroll-top {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            width: 48px;
+            height: 48px;
+            background: var(--salmon-accent);
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(255,127,122,0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+        }
+
+        .scroll-top svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* DISCOVER TABLE SPECIFICS */
+        .ctr-high {
+            color: #1a7a45;
+            font-weight: 700;
+        }
+
+        .ctr-normal {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        /* NOTE BOX */
+        .note {
+            font-size: 13px;
+            color: var(--text-tertiary);
+            font-style: italic;
+            margin-top: 16px;
+            padding: 16px;
+            background: var(--bg-surface);
+            border-radius: 8px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero-kpis {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .grid-4 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .grid-3 {
+                grid-template-columns: 1fr;
+            }
+
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .channel-row {
+                flex-wrap: wrap;
+            }
+
+            .channel-name {
+                width: 100%;
+                margin-bottom: 8px;
+            }
+
+            .channel-bar-wrapper {
+                width: 100%;
+                margin: 0 0 8px 0;
+            }
+
+            .channel-stats {
+                width: 100%;
+                justify-content: flex-start;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                gap: 12px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAV -->
+    <nav>
+        <div class="container">
+            <div class="nav-brand">agenciaSEO.eu</div>
+            <div class="nav-links">
+                <a href="#resumen" class="active">Resumen</a>
+                <a href="#trafico">Tráfico</a>
+                <a href="#articulos">Artículos</a>
+                <a href="#discover">Discover</a>
+                <a href="#recomendaciones">Recomendaciones</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero" id="resumen">
+        <div class="container">
+            <p class="hero-eyebrow">Informe Mensual de Rendimiento</p>
+            <h1 class="hero-title">valenciaplaza.com</h1>
+            <p class="hero-subtitle">Marzo 2026 · Fuente: Google Analytics 4 + Google Search Console</p>
+            
+            <div class="hero-kpis">
+                <div class="hero-kpi">
+                    <div class="hero-kpi-value">4,86M</div>
+                    <div class="hero-kpi-label">Sesiones totales</div>
+                </div>
+                <div class="hero-kpi">
+                    <div class="hero-kpi-value">2,25M</div>
+                    <div class="hero-kpi-label">Usuarios únicos</div>
+                </div>
+                <div class="hero-kpi">
+                    <div class="hero-kpi-value">6,60M</div>
+                    <div class="hero-kpi-label">Páginas vistas</div>
+                </div>
+                <div class="hero-kpi">
+                    <div class="hero-kpi-value">3,65M</div>
+                    <div class="hero-kpi-label">Clicks Discover</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- TRÁFICO POR CANAL -->
+    <section id="trafico">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Adquisición</p>
+                <h2 class="section-title">Tráfico por canal</h2>
+            </div>
+
+            <div class="card">
+                <div class="channel-row">
+                    <div class="channel-name">Direct</div>
+                    <div class="channel-bar-wrapper">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 56.3%"></div>
+                        </div>
+                    </div>
+                    <div class="channel-stats">
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">2.820.838</div>
+                            <div class="channel-stat-label">Sesiones</div>
+                        </div>
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">56,3%</div>
+                            <div class="channel-stat-label">Distribución</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="channel-row">
+                    <div class="channel-name">Organic Search</div>
+                    <div class="channel-bar-wrapper">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 36%"></div>
+                        </div>
+                    </div>
+                    <div class="channel-stats">
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">1.805.288</div>
+                            <div class="channel-stat-label">Sesiones</div>
+                        </div>
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">36,0%</div>
+                            <div class="channel-stat-label">Distribución</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="channel-row">
+                    <div class="channel-name">Organic Social</div>
+                    <div class="channel-bar-wrapper">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 6.6%"></div>
+                        </div>
+                    </div>
+                    <div class="channel-stats">
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">331.563</div>
+                            <div class="channel-stat-label">Sesiones</div>
+                        </div>
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">6,6%</div>
+                            <div class="channel-stat-label">Distribución</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="channel-row">
+                    <div class="channel-name">Referral</div>
+                    <div class="channel-bar-wrapper">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 2%"></div>
+                        </div>
+                    </div>
+                    <div class="channel-stats">
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">33.054</div>
+                            <div class="channel-stat-label">Sesiones</div>
+                        </div>
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">0,7%</div>
+                            <div class="channel-stat-label">Distribución</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="channel-row">
+                    <div class="channel-name">Otros</div>
+                    <div class="channel-bar-wrapper">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 1%"></div>
+                        </div>
+                    </div>
+                    <div class="channel-stats">
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">20.076</div>
+                            <div class="channel-stat-label">Sesiones</div>
+                        </div>
+                        <div class="channel-stat">
+                            <div class="channel-stat-value">0,4%</div>
+                            <div class="channel-stat-label">Distribución</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="insight-box alert">
+                <p class="insight-box-title">Atribución a revisar</p>
+                <p>El peso elevado del canal Direct (56,3%) se debe principalmente a tráfico de Discover que GA4 no está atribuyendo correctamente. Este volumen no corresponde a accesos directos reales, sino a visitas desde el feed de Google que llegan sin parámetros de campaña.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARTÍCULOS MÁS VISTOS -->
+    <section id="articulos" style="background: var(--bg-surface);">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Contenido</p>
+                <h2 class="section-title">Artículos más vistos</h2>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Artículo</th>
+                            <th style="text-align: right;">Páginas vistas</th>
+                            <th style="text-align: right;">Usuarios</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="table-rank">1</td>
+                            <td>
+                                <div class="table-title">La Fe logra el 2.º caso en España de maternidad con déficit de CPT2</div>
+                                <div class="table-url">/valenciaplaza/vivir-mejor/la-fe-logra-el-segundo-caso...</div>
+                            </td>
+                            <td class="table-number">190.099</td>
+                            <td class="table-number-secondary">191.998</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">2</td>
+                            <td>
+                                <div class="table-title">PP y Vox pactan elevar a 15 meses el empadronamiento mínimo para la RVI</div>
+                                <div class="table-url">/valenciaplaza/comunitat-valenciana1/pp-y-vox-pactan...</div>
+                            </td>
+                            <td class="table-number">135.000</td>
+                            <td class="table-number-secondary">129.753</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">3</td>
+                            <td>
+                                <div class="table-title">El 61% de enfermeras y fisioterapeutas ha pensado en dejar la profesión</div>
+                                <div class="table-url">/valenciaplaza/comunitat-valenciana1/el-61-de-enfermeras...</div>
+                            </td>
+                            <td class="table-number">82.897</td>
+                            <td class="table-number-secondary">82.036</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">4</td>
+                            <td>
+                                <div class="table-title">El Gobierno pide a Fiscalía que investigue a la Generalitat por multas en la Dana</div>
+                                <div class="table-url">/valenciaplaza/comunitat-valenciana1/trabajo-pide-a-la-fiscalia...</div>
+                            </td>
+                            <td class="table-number">75.371</td>
+                            <td class="table-number-secondary">72.444</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">5</td>
+                            <td>
+                                <div class="table-title">El Ayuntamiento de València inicia trámite para denegar licencia a colmena de Russafa</div>
+                                <div class="table-url">/valenciaplaza/valencia/el-ayuntamiento-de-valencia-inicia...</div>
+                            </td>
+                            <td class="table-number">67.780</td>
+                            <td class="table-number-secondary">63.297</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">6</td>
+                            <td>
+                                <div class="table-title">El agente que desoyó las órdenes y fue a vigilar cauces en la Dana</div>
+                                <div class="table-url">/valenciaplaza/comunitat-valenciana1/el-agente-que-desoyo...</div>
+                            </td>
+                            <td class="table-number">63.328</td>
+                            <td class="table-number-secondary">59.824</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">7</td>
+                            <td>
+                                <div class="table-title">Juan Roig: "No creo en Hacendado ni en la marca X, creo en la calidad X"</div>
+                                <div class="table-url">/valenciaplaza/empresas1/juan-roig-yo-no-creo...</div>
+                            </td>
+                            <td class="table-number">60.228</td>
+                            <td class="table-number-secondary">59.578</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">8</td>
+                            <td>
+                                <div class="table-title">El Ayuntamiento de València empezará a cobrar la nueva tasa de basuras en abril</div>
+                                <div class="table-url">/valenciaplaza/valencia/el-ayuntamiento-de-valencia-empezara...</div>
+                            </td>
+                            <td class="table-number">57.490</td>
+                            <td class="table-number-secondary">52.035</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">9</td>
+                            <td>
+                                <div class="table-title">Picassent ofrece a los afectados por la Dana comprarles sus viviendas</div>
+                                <div class="table-url">/valenciaplaza/comarca-y-empresa/picassent-ofrece...</div>
+                            </td>
+                            <td class="table-number">49.632</td>
+                            <td class="table-number-secondary">46.566</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">10</td>
+                            <td>
+                                <div class="table-title">Estudio Dana: anomalías del Mediterráneo dispararon un 40% las lluvias</div>
+                                <div class="table-url">/valenciaplaza/comunitat-valenciana1/un-estudio-sobre-la-dana...</div>
+                            </td>
+                            <td class="table-number">46.426</td>
+                            <td class="table-number-secondary">46.654</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">11</td>
+                            <td>
+                                <div class="table-title">Le Duff compra Panamar Bakery Group, proveedor de Mercadona</div>
+                                <div class="table-url">/valenciaplaza/empresas1/el-grupo-frances-le-duff...</div>
+                            </td>
+                            <td class="table-number">46.263</td>
+                            <td class="table-number-secondary">44.096</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">12</td>
+                            <td>
+                                <div class="table-title">Mercadona pone en marcha nuevo modelo de tienda (3.700 M€)</div>
+                                <div class="table-url">/valenciaplaza/empresas1/mercadona-pone-en-marcha...</div>
+                            </td>
+                            <td class="table-number">46.149</td>
+                            <td class="table-number-secondary">43.499</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">13</td>
+                            <td>
+                                <div class="table-title">Catalá ficha como jefa de adicciones a la exdirectora de Salud Pública</div>
+                                <div class="table-url">/valenciaplaza/valencia/catala-ficha-como-jefa...</div>
+                            </td>
+                            <td class="table-number">37.397</td>
+                            <td class="table-number-secondary">—</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">14</td>
+                            <td>
+                                <div class="table-title">Roig Arena programa espectáculo gratuito de 350 drones para las Fallas</div>
+                                <div class="table-url">/noticas-cultura.../el-roig-arena-programa...</div>
+                            </td>
+                            <td class="table-number">35.504</td>
+                            <td class="table-number-secondary">—</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">15</td>
+                            <td>
+                                <div class="table-title">Huelga MetroValencia y Tram: advertencia de colapso en la movilidad por Fallas</div>
+                                <div class="table-url">/valenciaplaza/comunitat-valenciana1/la-union-de-consumidores...</div>
+                            </td>
+                            <td class="table-number">34.631</td>
+                            <td class="table-number-secondary">—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ENGAGEMENT -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Engagement</p>
+                <h2 class="section-title">Artículos con mayor tiempo de lectura</h2>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Artículo</th>
+                            <th style="text-align: right;">Tiempo medio</th>
+                            <th style="text-align: right;">Páginas vistas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="table-rank">1</td>
+                            <td>
+                                <div class="table-title">Boluda, sobre la propuesta de financiación del Gobierno</div>
+                            </td>
+                            <td class="table-number">9:01</td>
+                            <td class="table-number-secondary">623</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">2</td>
+                            <td>
+                                <div class="table-title">La UPV reúne a instituciones para analizar el futuro de las ciudades inteligentes</div>
+                            </td>
+                            <td class="table-number">6:44</td>
+                            <td class="table-number-secondary">536</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">3</td>
+                            <td>
+                                <div class="table-title">La Generalitat pone en servicio el Puente de l'Omet de Picassent, dañado por la Dana</div>
+                            </td>
+                            <td class="table-number">5:13</td>
+                            <td class="table-number-secondary">944</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">4</td>
+                            <td>
+                                <div class="table-title">¿Por qué 11 millones de españoles no hacen ejercicio?</div>
+                            </td>
+                            <td class="table-number">3:58</td>
+                            <td class="table-number-secondary">515</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">5</td>
+                            <td>
+                                <div class="table-title">Las adquisiciones empresariales en 2026: el mercado de compradores</div>
+                            </td>
+                            <td class="table-number">3:46</td>
+                            <td class="table-number-secondary">638</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">6</td>
+                            <td>
+                                <div class="table-title">Iñaki Berenguer (LifeX Ventures): "Gracias a la IA vamos a vivir más y mejor"</div>
+                            </td>
+                            <td class="table-number">3:14</td>
+                            <td class="table-number-secondary">552</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">7</td>
+                            <td>
+                                <div class="table-title">Rovira: "Si aceptar el modelo de financiación supone someternos a Montero..."</div>
+                            </td>
+                            <td class="table-number">2:59</td>
+                            <td class="table-number-secondary">663</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">8</td>
+                            <td>
+                                <div class="table-title">Rapapolvo del TSJCV a la jueza de la Dana a propósito de Mazón</div>
+                            </td>
+                            <td class="table-number">2:58</td>
+                            <td class="table-number-secondary">3.610</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">9</td>
+                            <td>
+                                <div class="table-title">Hacer las cosas bien... aunque solo sea para ganar votos (Opinión)</div>
+                            </td>
+                            <td class="table-number">2:50</td>
+                            <td class="table-number-secondary">592</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">10</td>
+                            <td>
+                                <div class="table-title">Fernando Suárez (IBM): "Nuestro centro en València ya se nos queda corto"</div>
+                            </td>
+                            <td class="table-number">2:43</td>
+                            <td class="table-number-secondary">1.689</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="insight-box">
+                <p class="insight-box-title">Entrevistas y análisis lideran el engagement</p>
+                <p>Los artículos con mayor tiempo de lectura son entrevistas en profundidad a directivos y piezas de análisis político-económico. Este formato genera la duración de sesión más alta del sitio.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIONES -->
+    <section style="background: var(--bg-surface);">
+        <div class="container">
+            <div class="grid-2">
+                <div>
+                    <div class="section-header">
+                        <p class="section-eyebrow">Navegación</p>
+                        <h2 class="section-title">Secciones más vistas</h2>
+                    </div>
+
+                    <div class="card" style="background: #fff;">
+                        <div class="channel-row">
+                            <div class="channel-name">Comunitat Valenciana</div>
+                            <div class="channel-bar-wrapper">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div class="channel-stat">
+                                <div class="channel-stat-value">28,6%</div>
+                            </div>
+                        </div>
+                        <div class="channel-row">
+                            <div class="channel-name">Portada</div>
+                            <div class="channel-bar-wrapper">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 58%"></div>
+                                </div>
+                            </div>
+                            <div class="channel-stat">
+                                <div class="channel-stat-value">16,5%</div>
+                            </div>
+                        </div>
+                        <div class="channel-row">
+                            <div class="channel-name">Valencia (ciudad)</div>
+                            <div class="channel-bar-wrapper">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 55%"></div>
+                                </div>
+                            </div>
+                            <div class="channel-stat">
+                                <div class="channel-stat-value">15,6%</div>
+                            </div>
+                        </div>
+                        <div class="channel-row">
+                            <div class="channel-name">Empresas</div>
+                            <div class="channel-bar-wrapper">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 40%"></div>
+                                </div>
+                            </div>
+                            <div class="channel-stat">
+                                <div class="channel-stat-value">11,3%</div>
+                            </div>
+                        </div>
+                        <div class="channel-row">
+                            <div class="channel-name">Comarca y empresa</div>
+                            <div class="channel-bar-wrapper">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 28%"></div>
+                                </div>
+                            </div>
+                            <div class="channel-stat">
+                                <div class="channel-stat-value">7,9%</div>
+                            </div>
+                        </div>
+                        <div class="channel-row">
+                            <div class="channel-name">Plaza Deportiva</div>
+                            <div class="channel-bar-wrapper">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 27%"></div>
+                                </div>
+                            </div>
+                            <div class="channel-stat">
+                                <div class="channel-stat-value">7,6%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="section-header">
+                        <p class="section-eyebrow">Taxonomía</p>
+                        <h2 class="section-title">Tags más populares</h2>
+                    </div>
+
+                    <div class="card" style="background: #fff;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Tag</th>
+                                    <th style="text-align: right;">Vistas</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="table-rank">1</td>
+                                    <td><span class="badge badge-red">INCENDIO</span></td>
+                                    <td class="table-number-secondary">526</td>
+                                </tr>
+                                <tr>
+                                    <td class="table-rank">2</td>
+                                    <td><span class="badge badge-gray">accidente-avenida-del-cid</span></td>
+                                    <td class="table-number-secondary">483</td>
+                                </tr>
+                                <tr>
+                                    <td class="table-rank">3</td>
+                                    <td><span class="badge badge-blue">manifestacion</span></td>
+                                    <td class="table-number-secondary">480</td>
+                                </tr>
+                                <tr>
+                                    <td class="table-rank">4</td>
+                                    <td><span class="badge badge-amber">almuerzo</span></td>
+                                    <td class="table-number-secondary">411</td>
+                                </tr>
+                                <tr>
+                                    <td class="table-rank">5</td>
+                                    <td><span class="badge badge-green">villarreal-cf</span></td>
+                                    <td class="table-number-secondary">379</td>
+                                </tr>
+                                <tr>
+                                    <td class="table-rank">6</td>
+                                    <td><span class="badge badge-blue">podcast</span></td>
+                                    <td class="table-number-secondary">342</td>
+                                </tr>
+                                <tr>
+                                    <td class="table-rank">7</td>
+                                    <td><span class="badge badge-blue">ayuntamiento-de-valencia</span></td>
+                                    <td class="table-number-secondary">297</td>
+                                </tr>
+                                <tr>
+                                    <td class="table-rank">8</td>
+                                    <td><span class="badge badge-red">SUCESOS</span></td>
+                                    <td class="table-number-secondary">237</td>
+                                </tr>
+                                <tr>
+                                    <td class="table-rank">9</td>
+                                    <td><span class="badge badge-gray">powerco</span></td>
+                                    <td class="table-number-secondary">213</td>
+                                </tr>
+                                <tr>
+                                    <td class="table-rank">10</td>
+                                    <td><span class="badge badge-amber">fallas</span></td>
+                                    <td class="table-number-secondary">176</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="note">Los volúmenes son bajos porque las páginas de tag actúan como índices de navegación, no como destinos directos de tráfico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCOVER -->
+    <section id="discover">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Google Discover</p>
+                <h2 class="section-title">Rendimiento en Discover</h2>
+            </div>
+
+            <div class="grid-3" style="margin-bottom: 32px;">
+                <div class="card card-accent">
+                    <div class="card-value">3.653.388</div>
+                    <div class="card-label">Clicks totales (canal completo)</div>
+                </div>
+                <div class="card card-accent">
+                    <div class="card-value">35,78M</div>
+                    <div class="card-label">Impresiones totales</div>
+                </div>
+                <div class="card card-accent">
+                    <div class="card-value">10,2%</div>
+                    <div class="card-label">CTR medio ponderado</div>
+                </div>
+            </div>
+
+            <div class="insight-box">
+                <p class="insight-box-title">Discover funciona bien</p>
+                <p>El canal Discover generó en marzo 3,65M de clicks totales y 35,78M de impresiones. El CTR medio del sector news en Discover oscila entre el 5-15%. Los artículos con CTR ≥ 14% se destacan en verde.</p>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Artículo</th>
+                            <th style="text-align: right;">Clicks</th>
+                            <th style="text-align: right;">Impresiones</th>
+                            <th style="text-align: right;">CTR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="table-rank">1</td>
+                            <td>
+                                <div class="table-title">La Fe: 2.º caso en España de maternidad con déficit CPT2</div>
+                            </td>
+                            <td class="table-number">191.168</td>
+                            <td class="table-number-secondary">1.173.179</td>
+                            <td class="table-number ctr-high">16,3%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">2</td>
+                            <td>
+                                <div class="table-title">PP y Vox: empadronamiento mínimo para RVI</div>
+                            </td>
+                            <td class="table-number">137.744</td>
+                            <td class="table-number-secondary">813.417</td>
+                            <td class="table-number ctr-high">16,9%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">3</td>
+                            <td>
+                                <div class="table-title">61% de enfermeras y fisioterapeutas ha pensado en dejar la profesión</div>
+                            </td>
+                            <td class="table-number">91.745</td>
+                            <td class="table-number-secondary">697.933</td>
+                            <td class="table-number ctr-normal">13,1%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">4</td>
+                            <td>
+                                <div class="table-title">Fiscalía investiga a la Generalitat por multas en la Dana</div>
+                            </td>
+                            <td class="table-number">79.829</td>
+                            <td class="table-number-secondary">552.224</td>
+                            <td class="table-number ctr-high">14,5%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">5</td>
+                            <td>
+                                <div class="table-title">Trámite para denegar licencia a colmena en Russafa</div>
+                            </td>
+                            <td class="table-number">68.839</td>
+                            <td class="table-number-secondary">479.209</td>
+                            <td class="table-number ctr-high">14,4%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">6</td>
+                            <td>
+                                <div class="table-title">Juan Roig: "No creo en Hacendado ni en la marca X"</div>
+                            </td>
+                            <td class="table-number">65.216</td>
+                            <td class="table-number-secondary">578.825</td>
+                            <td class="table-number ctr-normal">11,3%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">7</td>
+                            <td>
+                                <div class="table-title">El agente que desoyó órdenes y vigiló cauces en la Dana</div>
+                            </td>
+                            <td class="table-number">63.247</td>
+                            <td class="table-number-secondary">429.586</td>
+                            <td class="table-number ctr-high">14,7%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">8</td>
+                            <td>
+                                <div class="table-title">Nueva tasa de basuras: empieza a cobrarse en abril</div>
+                            </td>
+                            <td class="table-number">57.134</td>
+                            <td class="table-number-secondary">438.221</td>
+                            <td class="table-number ctr-normal">13,0%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">9</td>
+                            <td>
+                                <div class="table-title">Picassent ofrece comprar viviendas a afectados por la Dana</div>
+                            </td>
+                            <td class="table-number">52.220</td>
+                            <td class="table-number-secondary">409.022</td>
+                            <td class="table-number ctr-normal">12,8%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">10</td>
+                            <td>
+                                <div class="table-title">Dana: anomalías del Mediterráneo dispararon un 40% las lluvias</div>
+                            </td>
+                            <td class="table-number">49.120</td>
+                            <td class="table-number-secondary">383.792</td>
+                            <td class="table-number ctr-normal">12,8%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">11</td>
+                            <td>
+                                <div class="table-title">Le Duff compra Panamar Bakery Group, proveedor de Mercadona</div>
+                            </td>
+                            <td class="table-number">45.584</td>
+                            <td class="table-number-secondary">571.473</td>
+                            <td class="table-number ctr-normal">8,0%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">12</td>
+                            <td>
+                                <div class="table-title">Mercadona: nuevo modelo de tienda con inversión de 3.700 M€</div>
+                            </td>
+                            <td class="table-number">40.805</td>
+                            <td class="table-number-secondary">367.315</td>
+                            <td class="table-number ctr-normal">11,1%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">13</td>
+                            <td>
+                                <div class="table-title">Huelga MetroValencia: colapso en movilidad durante Fallas</div>
+                            </td>
+                            <td class="table-number">35.653</td>
+                            <td class="table-number-secondary">286.675</td>
+                            <td class="table-number ctr-normal">12,4%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">14</td>
+                            <td>
+                                <div class="table-title">Catalá ficha a exdirectora de Salud Pública para jefa de adicciones</div>
+                            </td>
+                            <td class="table-number">35.605</td>
+                            <td class="table-number-secondary">245.389</td>
+                            <td class="table-number ctr-high">14,5%</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">15</td>
+                            <td>
+                                <div class="table-title">El Gobierno expropia en ocho municipios para el Corredor Mediterráneo</div>
+                            </td>
+                            <td class="table-number">34.048</td>
+                            <td class="table-number-secondary">312.720</td>
+                            <td class="table-number ctr-normal">10,9%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECOMENDACIONES -->
+    <section id="recomendaciones" style="background: var(--bg-surface);">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Estrategia</p>
+                <h2 class="section-title">Recomendaciones editoriales</h2>
+            </div>
+
+            <div class="recommendation">
+                <div class="recommendation-number">1</div>
+                <h3 class="recommendation-title">La Dana sigue siendo el motor de tráfico: capitalizar la investigación judicial</h3>
+                <p>Seis de los 15 artículos más vistos y ocho de los 15 top en Discover son sobre la Dana, con 3,6M de clicks totales en el canal. Las piezas judiciales y de investigación concentran el mayor volumen: "El Gobierno pide a la Fiscalía que investigue a la Generalitat por anular multas a empresas en la Dana" (75.371 páginas vistas, 79.829 clicks en Discover) o "El agente que desoyó las órdenes y fue a vigilar cauces en la Dana" (63.328 vistas, 63.247 clicks). Se recomienda mantener cobertura con artículos explicativos de contexto —quién es quién, cronología de decisiones, consecuencias legales— para captar lectores que llegan por primera vez desde Discover y necesitan contexto previo.</p>
+            </div>
+
+            <div class="recommendation">
+                <div class="recommendation-number">2</div>
+                <h3 class="recommendation-title">Potenciar el formato entrevista larga: lidera en engagement y funciona bien en Discover</h3>
+                <p>Los artículos con mayor tiempo de lectura del mes son entrevistas en profundidad: "Boluda, sobre la propuesta de financiación del Gobierno" (9:01 min de media), "Fernando Suárez (IBM): Nuestro centro en València ya se nos queda corto" (2:43 min, 1.689 vistas) o "Iñaki Berenguer (LifeX Ventures): Gracias a la IA vamos a vivir más, mejor y más felices" (3:14 min). Cuando el entrevistado tiene notoriedad nacional, el formato también tracciona en Discover: "Juan Roig: Yo no creo en Hacendado ni en la marca X" generó 65.216 clicks con un CTR del 11,3%. Se recomienda incrementar la frecuencia a 2-3 entrevistas semanales priorizando perfiles con proyección nacional.</p>
+            </div>
+
+            <div class="recommendation">
+                <div class="recommendation-number">3</div>
+                <h3 class="recommendation-title">Las Fallas generaron tráfico local intenso: planificar el calendario festivo con antelación</h3>
+                <p>Los artículos sobre Fallas 2026 acumularon decenas de miles de visitas en web directa: "La Unión de Consumidores advierte del colapso en la movilidad por la huelga en MetroValencia durante Fallas" (34.631 vistas, 35.653 clicks en Discover), "El Roig Arena programa un espectáculo gratuito con 350 drones" (35.504 vistas) o "Convento Jerusalén, primer premio de Sección Especial de las Fallas 2026" (18.681 vistas). Sin embargo, este contenido llega tarde en búsqueda orgánica. Para Fallas 2027 se recomienda publicar guías de servicios —trenes, parking, programa, restricciones— con 3-4 semanas de antelación para posicionarse antes del evento.</p>
+            </div>
+
+            <div class="recommendation">
+                <div class="recommendation-number">4</div>
+                <h3 class="recommendation-title">Salud y sanidad: mayor potencial viral fuera de la Comunitat</h3>
+                <p>El artículo de mayor tráfico del mes es de salud: "La Fe logra el segundo caso en España de maternidad en una paciente con una enfermedad rara con déficit de CPT2" alcanzó 190.099 páginas vistas con un CTR del 16,3% en Discover —el más alto de todo el mes— y 1.173.179 impresiones. También funcionó bien "El 61% de enfermeras y fisioterapeutas ha pensado en dejar la profesión por falta de conciliación" (82.897 vistas, 91.745 clicks en Discover, CTR 13,1%). Estas piezas escapan del ámbito local porque conectan con audiencias de todo el país. Se recomienda crear una línea editorial de 'salud y ciencia' con al menos 1 pieza semanal de alcance estatal.</p>
+            </div>
+
+            <div class="recommendation">
+                <div class="recommendation-number">5</div>
+                <h3 class="recommendation-title">Mercadona y empresas valencianas de referencia nacional: funcionan muy bien en Discover</h3>
+                <p>El contenido sobre grandes empresas con protagonistas de notoriedad nacional es el segundo gran motor de Discover este mes: "Juan Roig: Yo no creo en Hacendado ni en la marca X, creo en la calidad X" (65.216 clicks, CTR 11,3%), "Mercadona pone en marcha un nuevo modelo de tienda en el que invertirá 3.700 millones" (40.805 clicks) y "El grupo francés Le Duff compra la española Panamar Bakery Group, proveedor de pan de Mercadona" (45.584 clicks). Se recomienda reforzar la cobertura de Mercadona, Ford Almussafes, Vicky Foods, Carmencita y otras empresas valencianas con presencia nacional, apostando por declaraciones exclusivas y datos de negocio que no ofrezcan otros medios.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">agenciaSEO.eu</div>
+                <div class="footer-text">Informe generado con datos de GA4 (ID 191551499) + Google Search Console · Marzo 2026</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script>
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 400) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Active nav on scroll
+        const sections = document.querySelectorAll('section[id], header[id]');
+        const navLinks = document.querySelectorAll('.nav-links a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
